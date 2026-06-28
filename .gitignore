@@ -1,0 +1,50 @@
+
+# Python
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Logs
+logs/
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+```
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Ollama
+*.gguf
+
+# Terraform
+.terraform/
+terraform.tfstate*
+```
+
